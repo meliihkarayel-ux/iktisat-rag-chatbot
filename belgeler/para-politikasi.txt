@@ -1,0 +1,13 @@
+Para politikası, merkez bankasının fiyat istikrarı başta olmak üzere makroekonomik hedeflere ulaşmak için para arzını ve faiz oranlarını yönetmesidir. Türkiye'de para politikasını Türkiye Cumhuriyet Merkez Bankası (TCMB) yürütür ve temel amacı fiyat istikrarını sağlamaktır. Merkez bankası bağımsızlığı, para politikasının siyasi baskılardan uzak yürütülebilmesi açısından kritik kabul edilir.
+
+Merkez bankasının temel aracı politika faizidir. TCMB'de bu, bir hafta vadeli repo ihale faiz oranıdır. Politika faizi yükseltildiğinde bankaların fonlama maliyeti artar, kredi faizleri yükselir, tüketim ve yatırım harcamaları azalır ve toplam talep daralarak enflasyon üzerindeki baskı hafifler. Faiz indirimi ise tersine, ekonomiyi canlandırıcı etki yapar.
+
+Para politikasının diğer araçları arasında zorunlu karşılık oranları ve açık piyasa işlemleri (APİ) bulunur. Zorunlu karşılık, bankaların topladıkları mevduatın merkez bankasında tutmak zorunda oldukları kısmıdır; bu oran artırılırsa bankaların kredi verme kapasitesi azalır. Açık piyasa işlemlerinde merkez bankası tahvil alıp satarak piyasadaki likiditeyi ayarlar: tahvil satın alması piyasaya para verir, satması parayı çeker.
+
+Genişletici para politikası, faiz indirimi ve likidite artışı yoluyla toplam talebi canlandırmayı amaçlar; genellikle durgunluk dönemlerinde uygulanır. Daraltıcı (sıkı) para politikası ise faiz artışı yoluyla talebi kısarak enflasyonla mücadele eder. Para politikasının etkileri ekonomiye gecikmeyle yansır; bu aktarım mekanizması kredi kanalı, döviz kuru kanalı, varlık fiyatları kanalı ve beklenti kanalı üzerinden işler.
+
+Enflasyon hedeflemesi, merkez bankasının kamuoyuna açık bir enflasyon hedefi ilan ederek politikalarını bu hedefe göre yürüttüğü rejimdir. Türkiye 2006'dan beri açık enflasyon hedeflemesi uygular. Bu rejimin başarısı merkez bankasının güvenilirliğine ve beklentileri yönetebilmesine bağlıdır. Hedeften sapmalar hesap verme mekanizmalarını devreye sokar.
+
+Para arzı farklı tanımlarla ölçülür. M1 dar para arzıdır ve dolaşımdaki nakit ile vadesiz mevduatları kapsar. M2, M1'e vadeli mevduatların eklenmesiyle bulunur. M3 ise en geniş tanımdır ve repo, para piyasası fonları gibi kalemleri içerir. Parasal taban (M0) merkez bankasının doğrudan kontrol ettiği büyüklüktür.
+
+Miktar teorisine göre MV = PY eşitliği geçerlidir; burada M para arzı, V paranın dolaşım hızı, P fiyat düzeyi ve Y reel üretimdir. Dolaşım hızı ve üretim sabitken para arzındaki artış doğrudan fiyatlara yansır. Monetarist görüşün öncüsü Milton Friedman, enflasyonun her zaman ve her yerde parasal bir olgu olduğunu savunmuştur. Keynesyen görüş ise kısa dönemde para politikasının üretim ve istihdam üzerinde de güçlü etkileri olduğunu vurgular.

@@ -1,0 +1,13 @@
+Talep, tüketicilerin belirli bir fiyattan satın almaya hazır ve muktedir oldukları mal ve hizmet miktarıdır. Talep kanununa göre, diğer koşullar sabitken (ceteris paribus) bir malın fiyatı arttıkça talep edilen miktar azalır, fiyat düştükçe artar. Bu ters yönlü ilişki talep eğrisinin negatif eğimli olmasının nedenidir.
+
+Talebi etkileyen fiyat dışı faktörler şunlardır: tüketici geliri, ikame ve tamamlayıcı malların fiyatları, zevk ve tercihler, beklentiler ve tüketici sayısı. Bu faktörlerdeki değişim talep eğrisinin tamamını sağa veya sola kaydırır. Fiyat değişimi ise eğri üzerinde harekete yol açar; bu ikisini karıştırmamak önemlidir.
+
+Normal mallarda gelir arttıkça talep artar. Düşük (giffen olmayan inferior) mallarda ise gelir arttıkça talep azalır; örneğin gelir yükselince insanlar ucuz makarnadan daha kaliteli gıdaya geçebilir. İkame mallar birbirinin yerine kullanılabilen mallardır (çay-kahve); birinin fiyatı artınca diğerinin talebi artar. Tamamlayıcı mallar birlikte tüketilen mallardır (araba-benzin); birinin fiyatı artınca diğerinin talebi azalır.
+
+Arz, üreticilerin belirli bir fiyattan satmaya hazır oldukları mal ve hizmet miktarıdır. Arz kanununa göre fiyat arttıkça arz edilen miktar artar; çünkü yüksek fiyat üreticiye daha fazla kâr olanağı sunar. Arz eğrisi bu nedenle pozitif eğimlidir. Arzı etkileyen fiyat dışı faktörler arasında girdi maliyetleri, teknoloji, vergiler ve sübvansiyonlar, üretici beklentileri ve üretici sayısı bulunur.
+
+Piyasa dengesi, arz ve talep eğrilerinin kesiştiği noktada oluşur. Bu noktadaki fiyata denge fiyatı, miktara denge miktarı denir. Fiyat denge fiyatının üzerindeyse arz fazlası (surplus) oluşur ve fiyat düşme eğilimi gösterir. Fiyat denge fiyatının altındaysa talep fazlası (kıtlık, shortage) oluşur ve fiyat yükselme eğilimi gösterir. Piyasa mekanizması bu şekilde dengeye kendiliğinden ulaşır; Adam Smith bunu görünmez el olarak adlandırmıştır.
+
+Esneklik, bir değişkenin başka bir değişkendeki değişime ne kadar duyarlı olduğunu ölçer. Talebin fiyat esnekliği, fiyattaki yüzde 1'lik değişimin talep edilen miktarı yüzde kaç değiştirdiğini gösterir. Esneklik 1'den büyükse talep esnektir (lüks mallar), 1'den küçükse inelastiktir (ekmek, ilaç gibi zorunlu mallar). Esnekliği belirleyen faktörler: ikame olanakları, malın bütçedeki payı, zorunlu ya da lüks olması ve zaman ufkudur.
+
+Devletin fiyatlara müdahalesi taban fiyat ve tavan fiyat uygulamalarıyla olur. Tavan fiyat (örneğin kira kontrolü) denge fiyatının altında belirlenirse kıtlığa ve karaborsaya yol açabilir. Taban fiyat (örneğin asgari ücret veya tarımsal destekleme fiyatı) denge fiyatının üzerinde belirlenirse arz fazlasına neden olabilir.

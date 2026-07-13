@@ -1,0 +1,13 @@
+Enflasyon, bir ekonomide fiyatlar genel düzeyinin sürekli olarak artması durumudur. Tek bir malın fiyatının artması enflasyon değildir; enflasyondan söz edebilmek için fiyat artışlarının genele yayılmış ve süreklilik kazanmış olması gerekir. Enflasyon oranı genellikle Tüketici Fiyat Endeksi (TÜFE) ile ölçülür. TÜFE, hanehalklarının tükettiği belirli bir mal ve hizmet sepetinin fiyatındaki değişimi izler. Üretici Fiyat Endeksi (ÜFE) ise üreticilerin sattığı malların fiyat değişimini ölçer ve genellikle TÜFE'nin öncü göstergesi kabul edilir.
+
+Talep enflasyonu, toplam talebin toplam arzdan hızlı büyümesi sonucu ortaya çıkar. Ekonomide harcamalar üretim kapasitesini aştığında fiyatlar yukarı çekilir. Genişletici para politikası, kamu harcamalarındaki artış veya tüketici güvenindeki yükseliş talep enflasyonunu tetikleyebilir.
+
+Maliyet enflasyonu ise üretim maliyetlerindeki artıştan kaynaklanır. Ham madde fiyatlarının, enerji maliyetlerinin veya ücretlerin yükselmesi, üreticilerin fiyatlarını artırmasına yol açar. Döviz kurundaki artış da ithal girdi kullanan ekonomilerde maliyet enflasyonunun önemli bir kaynağıdır; buna kur geçişkenliği denir.
+
+Enflasyon beklentileri, enflasyonun kendini besleyen bir sürece dönüşmesinde kritik rol oynar. İşçiler gelecekte fiyatların artacağını bekliyorsa daha yüksek ücret talep eder, firmalar da bu maliyeti fiyatlarına yansıtır. Bu duruma ücret-fiyat sarmalı denir. Bu nedenle merkez bankaları beklenti yönetimine büyük önem verir.
+
+Hiperenflasyon, fiyatların kontrolden çıkarak aylık yüzde 50'nin üzerinde arttığı aşırı enflasyon durumudur. Tarihte Almanya (1923), Zimbabve (2008) ve Venezuela örnekleri bilinir. Hiperenflasyon genellikle kamu açıklarının para basılarak finanse edilmesi sonucu ortaya çıkar ve paranın değer saklama işlevini tamamen yok eder.
+
+Deflasyon, fiyatlar genel düzeyinin sürekli düşmesidir ve enflasyonun tersidir. İlk bakışta olumlu görünse de deflasyon tehlikelidir: tüketiciler fiyatların daha da düşeceği beklentisiyle harcamalarını erteler, talep daralır, üretim ve istihdam azalır. Japonya 1990'lardan itibaren uzun süre deflasyonla mücadele etmiştir. Dezenflasyon ise enflasyonun hala pozitif olmakla birlikte hızının yavaşlaması anlamına gelir ve genellikle olumlu karşılanır.
+
+Enflasyonun maliyetleri arasında satın alma gücünün azalması, gelir dağılımının sabit gelirliler aleyhine bozulması, fiyatların bilgi taşıma işlevinin zayıflaması ve uzun vadeli planlama yapmanın güçleşmesi sayılır. Ayrıca menü maliyetleri (fiyat etiketlerini sürekli güncelleme maliyeti) ve ayakkabı eskitme maliyeti (nakit tutmaktan kaçınmak için bankaya sık gitme) gibi kavramlar da literatürde yer alır.

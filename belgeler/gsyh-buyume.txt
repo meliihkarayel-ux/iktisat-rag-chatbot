@@ -1,0 +1,13 @@
+Gayri Safi Yurt İçi Hasıla (GSYH), bir ülke sınırları içinde belirli bir dönemde üretilen tüm nihai mal ve hizmetlerin piyasa değeridir. Nihai mal vurgusu önemlidir: ara mallar çifte sayımı önlemek için hesaba katılmaz. GSYH bir akım değişkendir, yani belirli bir dönemi (genellikle yıl veya çeyrek) kapsar.
+
+GSYH üç yöntemle hesaplanır ve üçü de aynı sonucu verir. Üretim yöntemi, tüm sektörlerin yarattığı katma değerleri toplar. Harcama yöntemi, GSYH = C + I + G + (X - M) formülüyle tüketim, yatırım, kamu harcamaları ve net ihracatı toplar. Gelir yöntemi ise üretim sürecinde elde edilen ücret, faiz, rant ve kârları toplar.
+
+Nominal GSYH cari fiyatlarla, reel GSYH ise sabit (baz yılı) fiyatlarla hesaplanır. Nominal GSYH'deki artış hem üretim hem fiyat artışını içerdiğinden, ekonomik büyüme reel GSYH ile ölçülür. Nominal GSYH'nin reel GSYH'ye oranı GSYH deflatörünü verir ve bu da bir enflasyon ölçüsüdür. Kişi başına GSYH, toplam GSYH'nin nüfusa bölünmesiyle bulunur ve ülkeler arası refah karşılaştırmalarında kullanılır. Satın alma gücü paritesi (SGP) düzeltmesi, ülkeler arasındaki fiyat farklarını dikkate alarak daha sağlıklı karşılaştırma sağlar.
+
+GSYH'nin refah ölçüsü olarak sınırlılıkları vardır: ev içi üretimi ve kayıt dışı ekonomiyi kapsamaz, gelir dağılımını göstermez, çevresel tahribatı düşmez ve boş zamanın değerini hesaba katmaz. Bu eksiklikleri gidermek için İnsani Gelişme Endeksi (İGE) gibi alternatif göstergeler geliştirilmiştir; İGE gelirin yanına eğitim ve sağlık boyutlarını ekler.
+
+Ekonomik büyüme, reel GSYH'nin zaman içinde artmasıdır. Uzun dönemli büyümenin kaynakları emek, sermaye birikimi, beşeri sermaye ve teknolojik gelişmedir. Solow büyüme modeline göre sermaye birikimi azalan verimler nedeniyle tek başına sürekli büyüme sağlayamaz; uzun dönemde kişi başına gelirin artması teknolojik ilerlemeye bağlıdır. İçsel büyüme teorileri ise teknolojiyi model içinde açıklar ve Ar-Ge, eğitim ve bilgi taşmalarına vurgu yapar.
+
+Konjonktür dalgaları (business cycles), ekonomik faaliyetin uzun dönemli eğilim etrafındaki dalgalanmalarıdır. Dört evresi vardır: genişleme, zirve, daralma ve dip. Reel GSYH'nin üst üste iki çeyrek küçülmesi teknik resesyon olarak tanımlanır. Uzun ve derin daralmalara depresyon denir; en bilinen örneği 1929 Büyük Buhranı'dır.
+
+Potansiyel GSYH, bir ekonominin mevcut kaynaklarıyla enflasyon yaratmadan üretebileceği maksimum çıktı düzeyidir. Fiili GSYH ile potansiyel GSYH arasındaki farka çıktı açığı denir. Pozitif çıktı açığı ekonominin aşırı ısındığını ve enflasyonist baskıyı, negatif açık ise atıl kapasiteyi ve işsizliği işaret eder.

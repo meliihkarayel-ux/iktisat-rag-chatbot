@@ -1,0 +1,13 @@
+İşsizlik, çalışma istek ve yeteneğinde olup cari ücret düzeyinde iş arayan kişilerin iş bulamaması durumudur. İşsizlik oranı, işsiz sayısının işgücüne bölünmesiyle hesaplanır. İşgücü, istihdam edilenler ile işsizlerin toplamıdır. Çalışma çağındaki nüfusun işgücüne katılanlarının oranına işgücüne katılım oranı denir. İş aramaktan vazgeçen kişiler işgücü dışında sayıldığından resmi işsizlik oranını düşürür; bu kişilere ümidi kırılmış işçiler denir.
+
+Friksiyonel (geçici) işsizlik, iş değiştirme veya işgücüne yeni katılma sürecindeki kısa süreli işsizliktir. İş arama süreci zaman aldığından her ekonomide kaçınılmaz olarak bulunur ve genellikle zararsız kabul edilir. Yeni mezunların iş araması tipik örnektir.
+
+Yapısal işsizlik, işgücünün nitelikleri ile açık pozisyonların gerektirdiği nitelikler arasındaki uyumsuzluktan kaynaklanır. Teknolojik değişim, sektörlerin gerilemesi veya bölgesel kaymalar yapısal işsizliğe yol açar. Örneğin otomasyon nedeniyle işini kaybeden bir fabrika işçisinin yazılım sektöründe iş bulamaması yapısal işsizliktir. Çözümü yeniden eğitim ve beceri kazandırma programlarıdır.
+
+Konjonktürel (devrevi) işsizlik, ekonomik daralma dönemlerinde toplam talebin düşmesi sonucu ortaya çıkan işsizliktir. Resesyonlarda artar, genişleme dönemlerinde azalır. Keynesyen iktisat özellikle bu işsizlik türüyle mücadelede genişletici maliye ve para politikalarını önerir. Mevsimlik işsizlik ise tarım ve turizm gibi sektörlerde faaliyetin mevsimlere bağlı olmasından kaynaklanır.
+
+Doğal işsizlik oranı, ekonomi potansiyel üretim düzeyindeyken geçerli olan işsizlik oranıdır; friksiyonel ve yapısal işsizliğin toplamından oluşur. Konjonktürel işsizliğin sıfır olduğu bu duruma tam istihdam denir; yani tam istihdam sıfır işsizlik demek değildir. Enflasyonu hızlandırmayan işsizlik oranı (NAIRU) kavramı da benzer bir eşiği ifade eder.
+
+Phillips eğrisi, enflasyon ile işsizlik arasındaki kısa dönemli ters yönlü ilişkiyi gösterir: işsizlik düştükçe ücret ve fiyat baskısı artar. Ancak 1970'lerdeki stagflasyon (yüksek enflasyon ve yüksek işsizliğin bir arada yaşanması) bu ilişkinin uzun dönemde geçerli olmadığını göstermiştir. Friedman ve Phelps'e göre uzun dönem Phillips eğrisi doğal işsizlik oranı düzeyinde diktir; para politikası uzun dönemde yalnızca enflasyonu belirler.
+
+Okun yasası, işsizlik ile büyüme arasındaki ampirik ilişkiyi ifade eder: işsizlik oranındaki her 1 puanlık artış, GSYH'nin potansiyelinin yaklaşık yüzde 2 altında kalmasıyla ilişkilidir. Bu katsayı ülkeden ülkeye ve dönemden döneme değişebilir. İşsizliğin maliyetleri yalnızca üretim kaybı değildir; beceri kaybı, yoksulluk, sosyal dışlanma ve psikolojik sorunlar gibi bireysel ve toplumsal maliyetler de doğurur.
