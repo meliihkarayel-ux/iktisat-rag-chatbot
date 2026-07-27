@@ -3,7 +3,7 @@
 Microsoft Foundry Local ile tamamen **çevrimdışı** çalışan, iktisat ders notlarından **kaynak göstererek** cevap veren bir soru-cevap asistanı.
 
 > Microsoft Türkiye CSU Summer School 2026 programı kapsamında geliştirilmiştir.
-> Geliştiren: Zeynep Karaayel (İktisat öğrencisi)
+> Geliştiren: Melih Berkin Karayel (İktisat öğrencisi)
 
 ## Ne Yapar?
 
